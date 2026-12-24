@@ -1,0 +1,29 @@
+{
+ "service": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_TRANS_TRAFFICCALMING_P2/FeatureServer/383",
+ "dataset": "ODC_TRANS_TRAFFICCALMING_P2 (TRANS_TRAFFICCALMING_P2), Denver Open Data Catalog",
+ "server_count": 382,
+ "pulled_rows": 382,
+ "pulled_at": "2026-12-24",
+ "editingInfo_dataLastEditDate_epoch_ms": 1786130420700,
+ "fields": [
+  "OBJECTID",
+  "Facility_ID",
+  "Facility_Name",
+  "Nbrhd_Bikeway",
+  "Treatment",
+  "Year_Installed",
+  "Year_Upgraded",
+  "Material",
+  "Intersection_ID",
+  "Intersection_Name",
+  "Curb_Extension",
+  "CURB_EXT_DETAIL",
+  "STOP_CONTROL",
+  "Crosswalk_Legs",
+  "Status",
+  "Comments",
+  "GlobalID",
+  "geo_lon",
+  "geo_lat"
+ ]
+}

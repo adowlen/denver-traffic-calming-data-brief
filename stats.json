@@ -1,0 +1,557 @@
+{
+ "dataset": "ODC_TRANS_TRAFFICCALMING_P2 (TRANS_TRAFFICCALMING_P2), Denver Open Data Catalog, ArcGIS FeatureServer layer 383, services1.arcgis.com/zdB7qR0BtYrg0Xpl",
+ "snapshot_date": "2026-12-24",
+ "verification_2026_12_18": {
+  "rows": 382,
+  "built": 265,
+  "planned": 117
+ },
+ "rows_total": 382,
+ "status": [
+  {
+   "group": "Built",
+   "rows": 265,
+   "share_pct_derived": 69.37,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Planned",
+   "rows": 117,
+   "share_pct_derived": 30.63,
+   "small_group_under_30": false
+  }
+ ],
+ "treatment": [
+  {
+   "group": "Curb Extension Only",
+   "rows": 191,
+   "share_pct_derived": 50.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Traffic Circle",
+   "rows": 58,
+   "share_pct_derived": 15.18,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Pedestrian Refuge",
+   "rows": 42,
+   "share_pct_derived": 10.99,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Pinchpoint",
+   "rows": 20,
+   "share_pct_derived": 5.24,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Diverter",
+   "rows": 16,
+   "share_pct_derived": 4.19,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Chicane",
+   "rows": 16,
+   "share_pct_derived": 4.19,
+   "small_group_under_30": true
+  },
+  {
+   "group": "RRFB",
+   "rows": 15,
+   "share_pct_derived": 3.93,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Speed Cushion",
+   "rows": 15,
+   "share_pct_derived": 3.93,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Bike Box",
+   "rows": 9,
+   "share_pct_derived": 2.36,
+   "small_group_under_30": true
+  }
+ ],
+ "treatment_by_status": {
+  "Bike Box": {
+   "built": 6,
+   "planned": 3
+  },
+  "Chicane": {
+   "built": 5,
+   "planned": 11
+  },
+  "Curb Extension Only": {
+   "built": 134,
+   "planned": 57
+  },
+  "Diverter": {
+   "built": 11,
+   "planned": 5
+  },
+  "Pedestrian Refuge": {
+   "built": 33,
+   "planned": 9
+  },
+  "Pinchpoint": {
+   "built": 4,
+   "planned": 16
+  },
+  "RRFB": {
+   "built": 9,
+   "planned": 6
+  },
+  "Speed Cushion": {
+   "built": 15,
+   "planned": 0
+  },
+  "Traffic Circle": {
+   "built": 48,
+   "planned": 10
+  }
+ },
+ "material": [
+  {
+   "group": "Paint and Post",
+   "rows": 236,
+   "share_pct_derived": 61.78,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Paint, Post, and Asphalt",
+   "rows": 63,
+   "share_pct_derived": 16.49,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Paint",
+   "rows": 24,
+   "share_pct_derived": 6.28,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Concrete",
+   "rows": 18,
+   "share_pct_derived": 4.71,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Asphalt",
+   "rows": 16,
+   "share_pct_derived": 4.19,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Paint, Post, and Rubber",
+   "rows": 11,
+   "share_pct_derived": 2.88,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Metal",
+   "rows": 11,
+   "share_pct_derived": 2.88,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Rubber",
+   "rows": 3,
+   "share_pct_derived": 0.79,
+   "small_group_under_30": true
+  }
+ ],
+ "material_by_status": {
+  "Asphalt": {
+   "built": 14,
+   "planned": 2
+  },
+  "Concrete": {
+   "built": 18,
+   "planned": 0
+  },
+  "Metal": {
+   "built": 5,
+   "planned": 6
+  },
+  "Paint": {
+   "built": 19,
+   "planned": 5
+  },
+  "Paint and Post": {
+   "built": 150,
+   "planned": 86
+  },
+  "Paint, Post, and Asphalt": {
+   "built": 45,
+   "planned": 18
+  },
+  "Paint, Post, and Rubber": {
+   "built": 11,
+   "planned": 0
+  },
+  "Rubber": {
+   "built": 3,
+   "planned": 0
+  }
+ },
+ "year_installed_built_only": [
+  {
+   "group": "2023",
+   "rows": 228,
+   "share_pct_derived": 86.04,
+   "small_group_under_30": false
+  },
+  {
+   "group": "2022",
+   "rows": 15,
+   "share_pct_derived": 5.66,
+   "small_group_under_30": true
+  },
+  {
+   "group": "2021",
+   "rows": 10,
+   "share_pct_derived": 3.77,
+   "small_group_under_30": true
+  },
+  {
+   "group": "2020",
+   "rows": 7,
+   "share_pct_derived": 2.64,
+   "small_group_under_30": true
+  },
+  {
+   "group": "2019",
+   "rows": 5,
+   "share_pct_derived": 1.89,
+   "small_group_under_30": true
+  }
+ ],
+ "year_installed_null_rows": 117,
+ "year_upgraded_nonnull_rows": 0,
+ "nbrhd_bikeway": [
+  {
+   "group": "Yes",
+   "rows": 382,
+   "share_pct_derived": 100.0,
+   "small_group_under_30": false
+  }
+ ],
+ "nbrhd_bikeway_by_status": {
+  "Built": {
+   "yes": 265,
+   "rows": 265
+  },
+  "Planned": {
+   "yes": 117,
+   "rows": 117
+  }
+ },
+ "stop_control_recorded_denominator": 328,
+ "stop_control": [
+  {
+   "group": "All-way",
+   "rows": 115,
+   "share_pct_derived": 35.06,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Partial",
+   "rows": 111,
+   "share_pct_derived": 33.84,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Uncontrolled",
+   "rows": 72,
+   "share_pct_derived": 21.95,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Signal",
+   "rows": 30,
+   "share_pct_derived": 9.15,
+   "small_group_under_30": false
+  }
+ ],
+ "curb_extension_recorded_denominator": 326,
+ "curb_extension": [
+  {
+   "group": "Partial",
+   "rows": 129,
+   "share_pct_derived": 39.57,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Full",
+   "rows": 110,
+   "share_pct_derived": 33.74,
+   "small_group_under_30": false
+  },
+  {
+   "group": "None",
+   "rows": 87,
+   "share_pct_derived": 26.69,
+   "small_group_under_30": false
+  }
+ ],
+ "crosswalk_legs_recorded_denominator": 328,
+ "crosswalk_legs": [
+  {
+   "group": "All",
+   "rows": 159,
+   "share_pct_derived": 48.48,
+   "small_group_under_30": false
+  },
+  {
+   "group": "None",
+   "rows": 124,
+   "share_pct_derived": 37.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Partial",
+   "rows": 45,
+   "share_pct_derived": 13.72,
+   "small_group_under_30": false
+  }
+ ],
+ "intersection_name_recorded_rows": 352,
+ "distinct_facility_ids": 35,
+ "distinct_facility_names": 38,
+ "top_facility_names": [
+  {
+   "group": "N PERRY ST",
+   "rows": 32,
+   "share_pct_derived": 8.38,
+   "small_group_under_30": false
+  },
+  {
+   "group": "N KEARNEY ST",
+   "rows": 25,
+   "share_pct_derived": 6.54,
+   "small_group_under_30": true
+  },
+  {
+   "group": "W 41ST AVE/N NAVAJO ST/W 40TH AVE",
+   "rows": 24,
+   "share_pct_derived": 6.28,
+   "small_group_under_30": true
+  },
+  {
+   "group": "S KEARNEY ST",
+   "rows": 24,
+   "share_pct_derived": 6.28,
+   "small_group_under_30": true
+  },
+  {
+   "group": "E 21ST AVE",
+   "rows": 16,
+   "share_pct_derived": 4.19,
+   "small_group_under_30": true
+  },
+  {
+   "group": "E 7TH AVE",
+   "rows": 15,
+   "share_pct_derived": 3.93,
+   "small_group_under_30": true
+  },
+  {
+   "group": "N JULIAN ST",
+   "rows": 14,
+   "share_pct_derived": 3.66,
+   "small_group_under_30": true
+  },
+  {
+   "group": "N WILLIAMS ST",
+   "rows": 14,
+   "share_pct_derived": 3.66,
+   "small_group_under_30": true
+  }
+ ],
+ "geo": {
+  "lon_min": -105.05210521354168,
+  "lon_max": -104.89392629181178,
+  "lat_min": 39.64066386432489,
+  "lat_max": 39.79106572849511,
+  "rows_with_geometry": 382
+ },
+ "neighborhood_join": {
+  "source": "stack warehouse layers/neighborhoods_clean.parquet (78 Denver neighborhoods)",
+  "method": "point-in-polygon (shapely STRtree, within)",
+  "facilities_matched": 382,
+  "facilities_unmatched": 0,
+  "match_rate_pct_derived": 100.0,
+  "distinct_neighborhoods_with_facilities": 33,
+  "top_neighborhoods": [
+   {
+    "group": "Five Points",
+    "rows": 45,
+    "share_pct_derived": 11.78,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Sloan Lake",
+    "rows": 34,
+    "share_pct_derived": 8.9,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Washington Park West",
+    "rows": 33,
+    "share_pct_derived": 8.64,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Whittier",
+    "rows": 28,
+    "share_pct_derived": 7.33,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Speer",
+    "rows": 24,
+    "share_pct_derived": 6.28,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Sunnyside",
+    "rows": 22,
+    "share_pct_derived": 5.76,
+    "small_group_under_30": true
+   },
+   {
+    "group": "City Park West",
+    "rows": 20,
+    "share_pct_derived": 5.24,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Berkeley",
+    "rows": 20,
+    "share_pct_derived": 5.24,
+    "small_group_under_30": true
+   },
+   {
+    "group": "West Highland",
+    "rows": 14,
+    "share_pct_derived": 3.66,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Baker",
+    "rows": 12,
+    "share_pct_derived": 3.14,
+    "small_group_under_30": true
+   }
+  ],
+  "top_neighborhoods_built": [
+   {
+    "group": "Five Points",
+    "rows": 36,
+    "share_pct_derived": 13.58,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Sloan Lake",
+    "rows": 34,
+    "share_pct_derived": 12.83,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Speer",
+    "rows": 24,
+    "share_pct_derived": 9.06,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Sunnyside",
+    "rows": 22,
+    "share_pct_derived": 8.3,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Washington Park West",
+    "rows": 21,
+    "share_pct_derived": 7.92,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Berkeley",
+    "rows": 20,
+    "share_pct_derived": 7.55,
+    "small_group_under_30": true
+   },
+   {
+    "group": "West Highland",
+    "rows": 14,
+    "share_pct_derived": 5.28,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Whittier",
+    "rows": 13,
+    "share_pct_derived": 4.91,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Baker",
+    "rows": 12,
+    "share_pct_derived": 4.53,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Country Club",
+    "rows": 8,
+    "share_pct_derived": 3.02,
+    "small_group_under_30": true
+   }
+  ]
+ },
+ "crash_join": {
+  "source": "stack warehouse layers/traffic_accidents_clean.parquet (Denver traffic accidents; reported years 2021-2026 in this copy; 106,121 rows total, 101,770 with coordinates)",
+  "crash_rows_with_coordinates": 101770,
+  "crash_reported_years": [
+   2021,
+   2026
+  ],
+  "method": "proximity only: planar approximation at Denver latitude, cKDTree query_ball_point, threshold 100 m; crash addresses are block-level, facility points are intersection points",
+  "distance_threshold_m": 100,
+  "built_facilities": {
+   "crashes_within_100m": 2332,
+   "share_of_crashes_pct_derived": 2.29,
+   "median_crashes_per_point": 6.0,
+   "points_with_zero_crashes_within_100m": 9
+  },
+  "all_facilities": {
+   "crashes_within_100m": 2781,
+   "share_of_crashes_pct_derived": 2.73,
+   "median_crashes_per_point": 5.0,
+   "points_with_zero_crashes_within_100m": 18
+  },
+  "control_random_points_from_crash_locations": {
+   "points_per_rep": 382,
+   "reps": 5,
+   "share_pct_derived_by_rep": [
+    25.98,
+    26.17,
+    26.2,
+    28.24,
+    25.73
+   ],
+   "mean_share_pct_derived": 26.46,
+   "note": "Random comparison points are sampled from crash locations themselves, so the control share reflects crash clustering: a set of points placed where crashes occur captures a similar share by construction. The facility share is read against this control, not against zero."
+  },
+  "interpretation_limit": "Proximity is descriptive only. No before/after comparison, no exposure denominator (no traffic or pedestrian volumes), and no causal claim is made."
+ },
+ "human_scale_derived": {
+  "bikeway_share": "382 of 382 facilities (every facility point in the layer, built and planned) record Nbrhd_Bikeway = Yes",
+  "built_in_2023_per_week_derived": 4.4,
+  "planned_share_of_pipeline_pct_derived": 30.6
+ },
+ "drift_vs_2026_12_18_verification": "None in the headline counts: pulled 2026-12-24, the layer still records 382 facilities, Built 265 / Planned 117, and the same treatment counter (Curb Extension Only 191, Traffic Circle 58, Pedestrian Refuge 42, Pinchpoint 20, Chicane 16, Diverter 16, RRFB 15, Speed Cushion 15, Bike Box 9)."
+}

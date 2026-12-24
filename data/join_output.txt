@@ -1,0 +1,170 @@
+{
+ "neighborhood_join": {
+  "source": "stack warehouse layers/neighborhoods_clean.parquet (78 Denver neighborhoods)",
+  "method": "point-in-polygon (shapely STRtree, within)",
+  "facilities_matched": 382,
+  "facilities_unmatched": 0,
+  "match_rate_pct_derived": 100.0,
+  "distinct_neighborhoods_with_facilities": 33,
+  "top_neighborhoods": [
+   {
+    "group": "Five Points",
+    "rows": 45,
+    "share_pct_derived": 11.78,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Sloan Lake",
+    "rows": 34,
+    "share_pct_derived": 8.9,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Washington Park West",
+    "rows": 33,
+    "share_pct_derived": 8.64,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Whittier",
+    "rows": 28,
+    "share_pct_derived": 7.33,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Speer",
+    "rows": 24,
+    "share_pct_derived": 6.28,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Sunnyside",
+    "rows": 22,
+    "share_pct_derived": 5.76,
+    "small_group_under_30": true
+   },
+   {
+    "group": "City Park West",
+    "rows": 20,
+    "share_pct_derived": 5.24,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Berkeley",
+    "rows": 20,
+    "share_pct_derived": 5.24,
+    "small_group_under_30": true
+   },
+   {
+    "group": "West Highland",
+    "rows": 14,
+    "share_pct_derived": 3.66,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Baker",
+    "rows": 12,
+    "share_pct_derived": 3.14,
+    "small_group_under_30": true
+   }
+  ],
+  "top_neighborhoods_built": [
+   {
+    "group": "Five Points",
+    "rows": 36,
+    "share_pct_derived": 13.58,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Sloan Lake",
+    "rows": 34,
+    "share_pct_derived": 12.83,
+    "small_group_under_30": false
+   },
+   {
+    "group": "Speer",
+    "rows": 24,
+    "share_pct_derived": 9.06,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Sunnyside",
+    "rows": 22,
+    "share_pct_derived": 8.3,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Washington Park West",
+    "rows": 21,
+    "share_pct_derived": 7.92,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Berkeley",
+    "rows": 20,
+    "share_pct_derived": 7.55,
+    "small_group_under_30": true
+   },
+   {
+    "group": "West Highland",
+    "rows": 14,
+    "share_pct_derived": 5.28,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Whittier",
+    "rows": 13,
+    "share_pct_derived": 4.91,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Baker",
+    "rows": 12,
+    "share_pct_derived": 4.53,
+    "small_group_under_30": true
+   },
+   {
+    "group": "Country Club",
+    "rows": 8,
+    "share_pct_derived": 3.02,
+    "small_group_under_30": true
+   }
+  ]
+ },
+ "crash_join": {
+  "source": "stack warehouse layers/traffic_accidents_clean.parquet (Denver traffic accidents; reported years 2021-2026 in this copy; 106,121 rows total, 101,770 with coordinates)",
+  "crash_rows_with_coordinates": 101770,
+  "crash_reported_years": [
+   2021,
+   2026
+  ],
+  "method": "proximity only: planar approximation at Denver latitude, cKDTree query_ball_point, threshold 100 m; crash addresses are block-level, facility points are intersection points",
+  "distance_threshold_m": 100,
+  "built_facilities": {
+   "crashes_within_100m": 2332,
+   "share_of_crashes_pct_derived": 2.29,
+   "median_crashes_per_point": 6.0,
+   "points_with_zero_crashes_within_100m": 9
+  },
+  "all_facilities": {
+   "crashes_within_100m": 2781,
+   "share_of_crashes_pct_derived": 2.73,
+   "median_crashes_per_point": 5.0,
+   "points_with_zero_crashes_within_100m": 18
+  },
+  "control_random_points_from_crash_locations": {
+   "points_per_rep": 382,
+   "reps": 5,
+   "share_pct_derived_by_rep": [
+    25.98,
+    26.17,
+    26.2,
+    28.24,
+    25.73
+   ],
+   "mean_share_pct_derived": 26.46,
+   "note": "Random comparison points are sampled from crash locations themselves, so the control share reflects crash clustering: a set of points placed where crashes occur captures a similar share by construction. The facility share is read against this control, not against zero."
+  },
+  "interpretation_limit": "Proximity is descriptive only. No before/after comparison, no exposure denominator (no traffic or pedestrian volumes), and no causal claim is made."
+ }
+}
